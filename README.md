@@ -7,6 +7,9 @@ green-phosphor CRT monitor, but it runs on any terminal (Windows, Linux, macOS).
 It's a pure console app — ANSI colours and cursor positioning, no GUI — so it
 looks right on a bare TTY.
 
+<img width="400" height="225" alt="FalloutTerminal" src="https://github.com/user-attachments/assets/bc8c9b4f-a86b-447a-836a-e0c4364ef1ab" />
+
+
 ## The hacking minigame
 
 You're shown a two-column memory dump full of junk characters with password
