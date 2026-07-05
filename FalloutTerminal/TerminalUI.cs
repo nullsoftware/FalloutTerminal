@@ -11,7 +11,6 @@ namespace FalloutTerminal
         public static readonly Random Rng = new();
 
         public const ConsoleColor Foreground = ConsoleColor.White;
-        public const ConsoleColor Dim = ConsoleColor.Gray;
         public const ConsoleColor Background = ConsoleColor.Black;
 
         public static void Init()

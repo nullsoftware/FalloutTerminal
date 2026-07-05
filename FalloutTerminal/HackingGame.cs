@@ -318,9 +318,7 @@ namespace FalloutTerminal
                     // Address.
                     var (sx, sy) = CellScreenPos(col, row, 0);
                     Console.SetCursorPosition(sx - (AddrWidth + 1), sy);
-                    Console.ForegroundColor = TerminalUI.Dim;
                     Console.Write("0x" + _addresses[col * Rows + row].ToString("X4") + " ");
-                    Console.ForegroundColor = TerminalUI.Foreground;
 
                     for (int x = 0; x < Width; x++)
                         Console.Write(_chars[col, row, x]);
